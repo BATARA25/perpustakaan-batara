@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perpustakaan Batara — E-Book Gratis</title>
+<meta name="description" content="28 e-book gratis karya Batara Prana: trading, bisnis, teknologi, diri dan keluarga. Baca dan unduh langsung, tanpa daftar.">
+<style>
+:root{--teal:#07332f;--teal2:#0b4f46;--plum:#3a1530;--amber:#d98a1f;--cream:#fff8ec;--ink:#17201d;--muted:#5b6a64;--line:#e3d9c8}
+*{box-sizing:border-box}body{margin:0;font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:linear-gradient(160deg,#fdf6e9,#eef6f1 45%,#f7eef3)}
+a{color:inherit} .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{background:radial-gradient(900px 500px at 85% -10%,#7a2d5a 0,transparent 55%),radial-gradient(700px 420px at -10% 110%,#14665a 0,transparent 55%),linear-gradient(135deg,var(--teal),var(--plum));color:var(--cream);overflow:hidden}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center;padding-top:54px;padding-bottom:46px}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--amber);margin:0 0 12px}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-family:Georgia,serif;font-weight:400}
+.lead{font-size:18px;line-height:1.6;color:#f3e9d7;max-width:34em;margin:0 0 22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;border:1.5px solid var(--teal2);text-decoration:none;font-weight:700;background:#fff;color:var(--teal2)}
+.btn.primary{background:linear-gradient(120deg,var(--amber),#b85c14);border-color:transparent;color:#fff}
+.hero .btn{background:transparent;color:var(--cream);border-color:#ffffff88}
+.hero .btn.primary{background:linear-gradient(120deg,var(--amber),#b85c14);color:#fff}
+.covers{display:grid;grid-template-columns:1fr 1fr;gap:14px;transform:rotate(2deg)}
+.covers img{width:100%;border-radius:14px;box-shadow:0 24px 50px #0008;display:block}
+.covers img:nth-child(2){transform:translateY(26px) rotate(2deg)}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;color:#f3e9d7}
+.stats b{font-size:26px;color:#fff;display:block}
+main{padding-top:38px;padding-bottom:10px}
+.tools{display:flex;flex-direction:column;gap:14px;margin-bottom:26px}
+input[type=search]{width:100%;padding:15px 18px;border-radius:14px;border:1.5px solid var(--line);font-size:16px;background:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:9px 15px;border-radius:999px;border:1.5px solid var(--teal2);background:#fff;color:var(--teal2);font-weight:700;cursor:pointer}
+.chip.active{background:var(--teal2);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 28px #3a153012}
+.cover img{width:100%;aspect-ratio:400/520;object-fit:cover;display:block}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.cat{margin:0;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#9a5a12}
+.card h3{margin:0;font-size:19px;line-height:1.25}
+.desc{margin:0;color:var(--muted);line-height:1.5;flex:1}
+.author{margin:0;font-family:Georgia,serif;font-style:italic;color:var(--plum)}
+.actions{display:flex;gap:8px;margin-top:8px}
+.actions .btn{padding:10px 16px;font-size:14px}
+.donasi{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff,#fdf1dc);border:1px solid var(--line);border-radius:22px;padding:26px;margin:38px 0}
+.donasi img{width:100%;border-radius:14px;display:block}
+.donasi h2{margin:0 0 10px;font-size:clamp(24px,4vw,34px);font-family:Georgia,serif;font-weight:400}
+.donasi p{line-height:1.6;color:var(--muted)}
+.gopay{color:var(--ink)!important;font-size:18px}
+.salin{padding:8px 14px;border-radius:999px;border:1.5px solid var(--teal2);background:#fff;color:var(--teal2);font-weight:700;cursor:pointer}
+footer{padding:30px 0 46px;color:var(--muted);line-height:1.6}
+.empty{display:none;text-align:center;padding:40px;color:var(--muted)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:40px;padding-bottom:34px}.covers{max-width:330px}.donasi{grid-template-columns:1fr}.donasi img{max-width:220px}.grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}.card h3{font-size:16px}.actions{flex-direction:column}.actions .btn{text-align:center}}
+</style></head><body>
+<header><div class="wrap hero"><div>
+<p class="kicker">Perpustakaan Batara</p>
+<h1>E-book gratis,<br><em>dibaca pelan-pelan.</em></h1>
+<p class="lead">28 judul karya Batara Prana tentang trading, bisnis, teknologi, diri, ayah, dan ibu. Baca dan unduh langsung, tanpa daftar, tanpa bayar.</p>
+<div class="hero-actions"><a class="btn primary" href="#katalog">Lihat katalog</a><a class="btn" href="ebook/cuek-sehat.pdf">Mulai dari Cuek Sehat</a></div>
+<div class="stats"><span><b>28</b>judul gratis</span><span><b>0</b>rupiah, tanpa daftar</span><span><b>HP</b>terbaca tanpa zoom</span></div>
+</div><div class="covers">
+<img src="sampul/cuek-sehat.jpg" alt="Sampul Cuek Sehat"><img src="sampul/bagaimana-the-fed-menentukan-suku-bunga.jpg" alt="Sampul Bagaimana The Fed Menentukan Suku Bunga">
+<img src="sampul/berdamai-dengan-diri-sendiri.jpg" alt="Sampul Berdamai dengan Diri Sendiri"><img src="sampul/fundamental-gold-xau.jpg" alt="Sampul Fundamental Gold XAU">
+</div></div></header>
+<main class="wrap" id="katalog">
+<section class="donasi"><img src="qris-gopay-merchant-batara.jpg" alt="QRIS GoPay Merchant Batara Prana">
+<div><p class="kicker">Donasi seikhlasnya</p><h2>Baca dengan tenang, kamu sedang bertumbuh.</h2>
+<p>Semua e-book di sini gratis. QRIS ini hanya untuk yang ingin berbagi seikhlasnya, tanpa kewajiban apa pun.</p>
+<p class="gopay">GoPay <strong>089509229635</strong> <button class="salin" type="button">Salin nomor</button></p></div></section>
+<div class="tools"><input type="search" id="cari" placeholder="Cari judul, misalnya: ayah, trading, AI, disiplin" aria-label="Cari e-book">
+<div class="chips"><button class="chip active" data-filter="Semua">Semua</button><button class="chip" data-filter="Strategi &amp; Kekuasaan">Strategi &amp; Kekuasaan</button><button class="chip" data-filter="Trading &amp; Makro">Trading &amp; Makro</button><button class="chip" data-filter="Bisnis &amp; Uang">Bisnis &amp; Uang</button><button class="chip" data-filter="Teknologi">Teknologi</button><button class="chip" data-filter="Diri &amp; Keluarga">Diri &amp; Keluarga</button><button class="chip" data-filter="Diri &amp; Hidup">Diri &amp; Hidup</button></div></div>
+<div class="grid" id="grid"><article class="card" data-cat="Strategi &amp; Kekuasaan" data-search="the dark art of power strategi &amp; kekuasaan strategi, psikologi manusia, dan anatomi kekuasaan.">
+<a class="cover" href="ebook/the-dark-art-of-power.pdf"><img src="sampul/the-dark-art-of-power.jpg" alt="Sampul THE DARK ART OF POWER" loading="lazy"></a>
+<div class="card-body"><p class="cat">Strategi &amp; Kekuasaan · 55 halaman</p>
+<h3>THE DARK ART OF POWER</h3><p class="desc">Strategi, psikologi manusia, dan anatomi kekuasaan.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/the-dark-art-of-power.pdf">Baca gratis</a><a class="btn" href="ebook/the-dark-art-of-power.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="dasar-dasar membaca fundamental gold / xau trading &amp; makro yield riil, dolar, inflasi, dan cara membaca berita emas.">
+<a class="cover" href="ebook/fundamental-gold-xau.pdf"><img src="sampul/fundamental-gold-xau.jpg" alt="Sampul Dasar-Dasar Membaca Fundamental Gold / XAU" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 33 halaman</p>
+<h3>Dasar-Dasar Membaca Fundamental Gold / XAU</h3><p class="desc">Yield riil, dolar, inflasi, dan cara membaca berita emas.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/fundamental-gold-xau.pdf">Baca gratis</a><a class="btn" href="ebook/fundamental-gold-xau.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="bagaimana the fed menentukan suku bunga trading &amp; makro taylor rule, mandat ganda fomc, dan cara membaca rumus tanpa tertipu rumus.">
+<a class="cover" href="ebook/bagaimana-the-fed-menentukan-suku-bunga.pdf"><img src="sampul/bagaimana-the-fed-menentukan-suku-bunga.jpg" alt="Sampul Bagaimana The Fed Menentukan Suku Bunga" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 24 halaman</p>
+<h3>Bagaimana The Fed Menentukan Suku Bunga</h3><p class="desc">Taylor Rule, mandat ganda FOMC, dan cara membaca rumus tanpa tertipu rumus.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/bagaimana-the-fed-menentukan-suku-bunga.pdf">Baca gratis</a><a class="btn" href="ebook/bagaimana-the-fed-menentukan-suku-bunga.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="belajar cara menggunakan metode smc / ict trading &amp; makro struktur, likuiditas, order block, dan fvg langkah demi langkah.">
+<a class="cover" href="ebook/smc-ict.pdf"><img src="sampul/smc-ict.jpg" alt="Sampul Belajar Cara Menggunakan Metode SMC / ICT" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 24 halaman</p>
+<h3>Belajar Cara Menggunakan Metode SMC / ICT</h3><p class="desc">Struktur, likuiditas, order block, dan FVG langkah demi langkah.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/smc-ict.pdf">Baca gratis</a><a class="btn" href="ebook/smc-ict.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="manajemen risiko &amp; psikologi trading trading &amp; makro bertahan dulu, baru berkembang.">
+<a class="cover" href="ebook/manajemen-risiko-psikologi-trading.pdf"><img src="sampul/manajemen-risiko-psikologi-trading.jpg" alt="Sampul Manajemen Risiko &amp; Psikologi Trading" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 24 halaman</p>
+<h3>Manajemen Risiko &amp; Psikologi Trading</h3><p class="desc">Bertahan dulu, baru berkembang.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/manajemen-risiko-psikologi-trading.pdf">Baca gratis</a><a class="btn" href="ebook/manajemen-risiko-psikologi-trading.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="price action &amp; candlestick dari nol trading &amp; makro membaca bahasa harga dari candle.">
+<a class="cover" href="ebook/price-action-candlestick.pdf"><img src="sampul/price-action-candlestick.jpg" alt="Sampul Price Action &amp; Candlestick dari Nol" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 24 halaman</p>
+<h3>Price Action &amp; Candlestick dari Nol</h3><p class="desc">Membaca bahasa harga dari candle.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/price-action-candlestick.pdf">Baca gratis</a><a class="btn" href="ebook/price-action-candlestick.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Trading &amp; Makro" data-search="order flow &amp; volume profile trading &amp; makro membaca arus di balik harga.">
+<a class="cover" href="ebook/order-flow-volume-profile.pdf"><img src="sampul/order-flow-volume-profile.jpg" alt="Sampul Order Flow &amp; Volume Profile" loading="lazy"></a>
+<div class="card-body"><p class="cat">Trading &amp; Makro · 24 halaman</p>
+<h3>Order Flow &amp; Volume Profile</h3><p class="desc">Membaca arus di balik harga.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/order-flow-volume-profile.pdf">Baca gratis</a><a class="btn" href="ebook/order-flow-volume-profile.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Bisnis &amp; Uang" data-search="ekspor &amp; impor tanpa tersesat bisnis &amp; uang dari peluang produk sampai dokumen dan pembayaran.">
+<a class="cover" href="ebook/ekspor-impor.pdf"><img src="sampul/ekspor-impor.jpg" alt="Sampul Ekspor &amp; Impor Tanpa Tersesat" loading="lazy"></a>
+<div class="card-body"><p class="cat">Bisnis &amp; Uang · 23 halaman</p>
+<h3>Ekspor &amp; Impor Tanpa Tersesat</h3><p class="desc">Dari peluang produk sampai dokumen dan pembayaran.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/ekspor-impor.pdf">Baca gratis</a><a class="btn" href="ebook/ekspor-impor.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Bisnis &amp; Uang" data-search="jualan online &amp; marketplace bisnis &amp; uang dari listing pertama sampai repeat order.">
+<a class="cover" href="ebook/jualan-online-marketplace.pdf"><img src="sampul/jualan-online-marketplace.jpg" alt="Sampul Jualan Online &amp; Marketplace" loading="lazy"></a>
+<div class="card-body"><p class="cat">Bisnis &amp; Uang · 24 halaman</p>
+<h3>Jualan Online &amp; Marketplace</h3><p class="desc">Dari listing pertama sampai repeat order.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/jualan-online-marketplace.pdf">Baca gratis</a><a class="btn" href="ebook/jualan-online-marketplace.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Bisnis &amp; Uang" data-search="copywriting yang menjual bisnis &amp; uang kata yang menggerakkan pembeli, tanpa manipulasi.">
+<a class="cover" href="ebook/copywriting-yang-menjual.pdf"><img src="sampul/copywriting-yang-menjual.jpg" alt="Sampul Copywriting yang Menjual" loading="lazy"></a>
+<div class="card-body"><p class="cat">Bisnis &amp; Uang · 24 halaman</p>
+<h3>Copywriting yang Menjual</h3><p class="desc">Kata yang menggerakkan pembeli, tanpa manipulasi.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/copywriting-yang-menjual.pdf">Baca gratis</a><a class="btn" href="ebook/copywriting-yang-menjual.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Bisnis &amp; Uang" data-search="keuangan pribadi &amp; investasi pemula bisnis &amp; uang uang bekerja, bukan habis.">
+<a class="cover" href="ebook/keuangan-pribadi-investasi.pdf"><img src="sampul/keuangan-pribadi-investasi.jpg" alt="Sampul Keuangan Pribadi &amp; Investasi Pemula" loading="lazy"></a>
+<div class="card-body"><p class="cat">Bisnis &amp; Uang · 24 halaman</p>
+<h3>Keuangan Pribadi &amp; Investasi Pemula</h3><p class="desc">Uang bekerja, bukan habis.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/keuangan-pribadi-investasi.pdf">Baca gratis</a><a class="btn" href="ebook/keuangan-pribadi-investasi.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Teknologi" data-search="belajar ai: pemula sampai profesional teknologi teori sampai praktik, bertahap dan terukur.">
+<a class="cover" href="ebook/belajar-ai.pdf"><img src="sampul/belajar-ai.jpg" alt="Sampul Belajar AI: Pemula sampai Profesional" loading="lazy"></a>
+<div class="card-body"><p class="cat">Teknologi · 23 halaman</p>
+<h3>Belajar AI: Pemula sampai Profesional</h3><p class="desc">Teori sampai praktik, bertahap dan terukur.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/belajar-ai.pdf">Baca gratis</a><a class="btn" href="ebook/belajar-ai.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Teknologi" data-search="ai untuk bisnis &amp; konten teknologi kerja lebih cepat, tetap manusia.">
+<a class="cover" href="ebook/ai-untuk-bisnis-konten.pdf"><img src="sampul/ai-untuk-bisnis-konten.jpg" alt="Sampul AI untuk Bisnis &amp; Konten" loading="lazy"></a>
+<div class="card-body"><p class="cat">Teknologi · 24 halaman</p>
+<h3>AI untuk Bisnis &amp; Konten</h3><p class="desc">Kerja lebih cepat, tetap manusia.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/ai-untuk-bisnis-konten.pdf">Baca gratis</a><a class="btn" href="ebook/ai-untuk-bisnis-konten.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Teknologi" data-search="python untuk pemula teknologi dari nol sampai bikin program sendiri.">
+<a class="cover" href="ebook/python-untuk-pemula.pdf"><img src="sampul/python-untuk-pemula.jpg" alt="Sampul Python untuk Pemula" loading="lazy"></a>
+<div class="card-body"><p class="cat">Teknologi · 24 halaman</p>
+<h3>Python untuk Pemula</h3><p class="desc">Dari nol sampai bikin program sendiri.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/python-untuk-pemula.pdf">Baca gratis</a><a class="btn" href="ebook/python-untuk-pemula.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="cuek sehat diri &amp; keluarga ilmu kehidupan agar tidak diatur orang lain.">
+<a class="cover" href="ebook/cuek-sehat.pdf"><img src="sampul/cuek-sehat.jpg" alt="Sampul Cuek Sehat" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Cuek Sehat</h3><p class="desc">Ilmu kehidupan agar tidak diatur orang lain.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/cuek-sehat.pdf">Baca gratis</a><a class="btn" href="ebook/cuek-sehat.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="berdamai dengan diri sendiri diri &amp; keluarga berhenti berperang dengan diri sendiri.">
+<a class="cover" href="ebook/berdamai-dengan-diri-sendiri.pdf"><img src="sampul/berdamai-dengan-diri-sendiri.jpg" alt="Sampul Berdamai dengan Diri Sendiri" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Berdamai dengan Diri Sendiri</h3><p class="desc">Berhenti berperang dengan diri sendiri.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/berdamai-dengan-diri-sendiri.pdf">Baca gratis</a><a class="btn" href="ebook/berdamai-dengan-diri-sendiri.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="surat yang tak pernah terkirim untuk ayah diri &amp; keluarga kata yang lama disimpan, akhirnya ditulis.">
+<a class="cover" href="ebook/surat-yang-tak-pernah-terkirim-untuk-ayah.pdf"><img src="sampul/surat-yang-tak-pernah-terkirim-untuk-ayah.jpg" alt="Sampul Surat yang Tak Pernah Terkirim untuk Ayah" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Surat yang Tak Pernah Terkirim untuk Ayah</h3><p class="desc">Kata yang lama disimpan, akhirnya ditulis.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/surat-yang-tak-pernah-terkirim-untuk-ayah.pdf">Baca gratis</a><a class="btn" href="ebook/surat-yang-tak-pernah-terkirim-untuk-ayah.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="ibu, maaf aku baru paham diri &amp; keluarga maaf, terima kasih, dan batas yang sehat.">
+<a class="cover" href="ebook/ibu-maaf-aku-baru-paham.pdf"><img src="sampul/ibu-maaf-aku-baru-paham.jpg" alt="Sampul Ibu, Maaf Aku Baru Paham" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Ibu, Maaf Aku Baru Paham</h3><p class="desc">Maaf, terima kasih, dan batas yang sehat.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/ibu-maaf-aku-baru-paham.pdf">Baca gratis</a><a class="btn" href="ebook/ibu-maaf-aku-baru-paham.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="jadi anak yang dibanggakan tanpa kehilangan diri diri &amp; keluarga membanggakan orang tua tanpa menghapus diri.">
+<a class="cover" href="ebook/jadi-anak-yang-dibanggakan.pdf"><img src="sampul/jadi-anak-yang-dibanggakan.jpg" alt="Sampul Jadi Anak yang Dibanggakan Tanpa Kehilangan Diri" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Jadi Anak yang Dibanggakan Tanpa Kehilangan Diri</h3><p class="desc">Membanggakan orang tua tanpa menghapus diri.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/jadi-anak-yang-dibanggakan.pdf">Baca gratis</a><a class="btn" href="ebook/jadi-anak-yang-dibanggakan.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="ayah tidak pernah bilang capek diri &amp; keluarga pengorbanan yang jarang diceritakan.">
+<a class="cover" href="ebook/ayah-tidak-pernah-bilang-capek.pdf"><img src="sampul/ayah-tidak-pernah-bilang-capek.jpg" alt="Sampul Ayah Tidak Pernah Bilang Capek" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Ayah Tidak Pernah Bilang Capek</h3><p class="desc">Pengorbanan yang jarang diceritakan.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/ayah-tidak-pernah-bilang-capek.pdf">Baca gratis</a><a class="btn" href="ebook/ayah-tidak-pernah-bilang-capek.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="doa ibu yang diam-diam menjaga diri &amp; keluarga doa, ikhtiar, dan hormat pada perbedaan.">
+<a class="cover" href="ebook/doa-ibu-yang-diam-diam-menjaga.pdf"><img src="sampul/doa-ibu-yang-diam-diam-menjaga.jpg" alt="Sampul Doa Ibu yang Diam-Diam Menjaga" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Doa Ibu yang Diam-Diam Menjaga</h3><p class="desc">Doa, ikhtiar, dan hormat pada perbedaan.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/doa-ibu-yang-diam-diam-menjaga.pdf">Baca gratis</a><a class="btn" href="ebook/doa-ibu-yang-diam-diam-menjaga.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="merawat orang tua saat kita mulai dewasa diri &amp; keluarga panduan praktis merawat dengan tenang.">
+<a class="cover" href="ebook/merawat-orang-tua-saat-dewasa.pdf"><img src="sampul/merawat-orang-tua-saat-dewasa.jpg" alt="Sampul Merawat Orang Tua Saat Kita Mulai Dewasa" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 23 halaman</p>
+<h3>Merawat Orang Tua Saat Kita Mulai Dewasa</h3><p class="desc">Panduan praktis merawat dengan tenang.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/merawat-orang-tua-saat-dewasa.pdf">Baca gratis</a><a class="btn" href="ebook/merawat-orang-tua-saat-dewasa.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="luka lama, hidup baru diri &amp; keluarga memutus rantai pola keluarga yang berulang.">
+<a class="cover" href="ebook/luka-lama-hidup-baru.pdf"><img src="sampul/luka-lama-hidup-baru.jpg" alt="Sampul Luka Lama, Hidup Baru" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 23 halaman</p>
+<h3>Luka Lama, Hidup Baru</h3><p class="desc">Memutus rantai pola keluarga yang berulang.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/luka-lama-hidup-baru.pdf">Baca gratis</a><a class="btn" href="ebook/luka-lama-hidup-baru.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="pulang: tentang rumah, ayah, dan ibu diri &amp; keluarga merantau, mudik, dan arti rumah yang berubah.">
+<a class="cover" href="ebook/pulang-rumah-ayah-ibu.pdf"><img src="sampul/pulang-rumah-ayah-ibu.jpg" alt="Sampul Pulang: Tentang Rumah, Ayah, dan Ibu" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Pulang: Tentang Rumah, Ayah, dan Ibu</h3><p class="desc">Merantau, mudik, dan arti rumah yang berubah.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/pulang-rumah-ayah-ibu.pdf">Baca gratis</a><a class="btn" href="ebook/pulang-rumah-ayah-ibu.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Keluarga" data-search="terima kasih, diriku yang bertahan diri &amp; keluarga syukur tanpa toxic positivity.">
+<a class="cover" href="ebook/terima-kasih-diriku-yang-bertahan.pdf"><img src="sampul/terima-kasih-diriku-yang-bertahan.jpg" alt="Sampul Terima Kasih, Diriku yang Bertahan" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Keluarga · 24 halaman</p>
+<h3>Terima Kasih, Diriku yang Bertahan</h3><p class="desc">Syukur tanpa toxic positivity.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/terima-kasih-diriku-yang-bertahan.pdf">Baca gratis</a><a class="btn" href="ebook/terima-kasih-diriku-yang-bertahan.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Hidup" data-search="disiplin &amp; kebiasaan diri &amp; hidup sistem kecil, hasil besar.">
+<a class="cover" href="ebook/disiplin-kebiasaan.pdf"><img src="sampul/disiplin-kebiasaan.jpg" alt="Sampul Disiplin &amp; Kebiasaan" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Hidup · 23 halaman</p>
+<h3>Disiplin &amp; Kebiasaan</h3><p class="desc">Sistem kecil, hasil besar.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/disiplin-kebiasaan.pdf">Baca gratis</a><a class="btn" href="ebook/disiplin-kebiasaan.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Hidup" data-search="berpikir jernih &amp; logika diri &amp; hidup anti tertipu, anti sesat pikir.">
+<a class="cover" href="ebook/berpikir-jernih-logika.pdf"><img src="sampul/berpikir-jernih-logika.jpg" alt="Sampul Berpikir Jernih &amp; Logika" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Hidup · 23 halaman</p>
+<h3>Berpikir Jernih &amp; Logika</h3><p class="desc">Anti tertipu, anti sesat pikir.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/berpikir-jernih-logika.pdf">Baca gratis</a><a class="btn" href="ebook/berpikir-jernih-logika.pdf" download>Unduh</a></div>
+</div></article>
+<article class="card" data-cat="Diri &amp; Hidup" data-search="kultivasi &amp; meditasi tiongkok diri &amp; hidup dari tahap awal hingga akhir, dengan batas keamanan yang jujur.">
+<a class="cover" href="ebook/kultivasi-meditasi-tiongkok.pdf"><img src="sampul/kultivasi-meditasi-tiongkok.jpg" alt="Sampul Kultivasi &amp; Meditasi Tiongkok" loading="lazy"></a>
+<div class="card-body"><p class="cat">Diri &amp; Hidup · 24 halaman</p>
+<h3>Kultivasi &amp; Meditasi Tiongkok</h3><p class="desc">Dari tahap awal hingga akhir, dengan batas keamanan yang jujur.</p>
+<p class="author">Batara Prana</p>
+<div class="actions"><a class="btn primary" href="ebook/kultivasi-meditasi-tiongkok.pdf">Baca gratis</a><a class="btn" href="ebook/kultivasi-meditasi-tiongkok.pdf" download>Unduh</a></div>
+</div></article>
+</div>
+<p class="empty" id="kosong">Tidak ada judul yang cocok. Coba kata lain.</p>
+<section class="donasi"><img src="qris-gopay-merchant-batara.jpg" alt="QRIS GoPay Merchant Batara Prana">
+<div><p class="kicker">Donasi seikhlasnya</p><h2>Satu halaman hari ini lebih baik daripada menunggu sempurna.</h2>
+<p>Semua e-book di sini gratis. QRIS ini hanya untuk yang ingin berbagi seikhlasnya, tanpa kewajiban apa pun.</p>
+<p class="gopay">GoPay <strong>089509229635</strong> <button class="salin" type="button">Salin nomor</button></p></div></section>
+<section><p class="kicker">Bundle gratis</p><h2 style="font-family:Georgia,serif;font-weight:400;font-size:32px;margin:0 0 10px">Fundamental Gold/XAU + THE DARK ART OF POWER</h2>
+<p style="color:var(--muted);line-height:1.6">Dua judul yang dulu satu bundle, sekarang keduanya gratis seperti yang lain.</p>
+<div class="hero-actions"><a class="btn primary" href="ebook/fundamental-gold-xau.pdf">Unduh Fundamental</a><a class="btn" href="ebook/the-dark-art-of-power.pdf">Unduh Dark Art</a></div></section>
+<section class="donasi"><img src="qris-gopay-merchant-batara.jpg" alt="QRIS GoPay Merchant Batara Prana">
+<div><p class="kicker">Donasi seikhlasnya</p><h2>Ilmu yang dibagikan tidak berkurang. Selamat membaca.</h2>
+<p>Semua e-book di sini gratis. QRIS ini hanya untuk yang ingin berbagi seikhlasnya, tanpa kewajiban apa pun.</p>
+<p class="gopay">GoPay <strong>089509229635</strong> <button class="salin" type="button">Salin nomor</button></p></div></section>
+</main>
+<footer><div class="wrap"><p><strong>Perpustakaan Batara</strong> · Karya Batara Prana. E-book gratis untuk dibaca dan dibagikan dengan nama penulis tetap tercantum, tidak untuk dijual ulang sebagai karya pihak lain.</p>
+<p>Isi edukasi, bukan nasihat keuangan, terapi, atau janji hasil. Periksa kembali aturan dan data terbaru dari sumber resmi.</p></div></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')],cari=document.getElementById('cari'),kosong=document.getElementById('kosong');
+let filter='Semua';
+function saring(){const q=cari.value.toLowerCase().trim();let n=0;
+cards.forEach(c=>{const ok=(filter==='Semua'||c.dataset.cat===filter)&&(!q||c.dataset.search.includes(q));c.style.display=ok?'':'none';if(ok)n++});
+kosong.style.display=n?'none':'block'}
+cari.addEventListener('input',saring);
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;saring()});
+document.querySelectorAll('.salin').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText('089509229635');b.textContent='Tersalin'}catch(e){b.textContent='089509229635'}});
+</script></body></html>
